@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyJP News - Japanese Learning News</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo-section">
+                <span class="logo-icon">N</span>
+                <span class="logo-text">EasyJP News</span>
+            </div>
+
+            <div class="menu-group">
+                <span class="menu-title">CATEGORIES</span>
+                <nav class="nav-menu">
+                    <a href="#" class="nav-item active" data-category="all"><i class="fa-solid fa-newspaper"></i> All
+                        News</a>
+                    <a href="#" class="nav-item" data-category="sports"><i class="fa-solid fa-running"></i> Sports</a>
+                    <a href="#" class="nav-item" data-category="education"><i class="fa-solid fa-graduation-cap"></i>
+                        Educational</a>
+                    <a href="#" class="nav-item" data-category="society"><i class="fa-solid fa-building"></i>
+                        Society</a>
+                </nav>
+            </div>
+
+            <!-- <div class="sidebar-footer">
+                <div class="jlpt-header">
+                    <span class="jlpt-label">JLPT Level</span>
+                    <span class="jlpt-badge">N4-N5</span>
+                </div>
+                <div class="jlpt-status">Adaptive simplification active</div>
+                <div class="progress-bar">
+                    <div class="progress"></div>
+                </div>
+            </div> -->
+        </aside>
+
+        <main class="main-content">
+            <header class="top-navbar">
+                <div class="search-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="searchInput" placeholder="Search news...">
+                </div>
+                <div class="navbar-actions">
+                    <button class="toggle-btn">FURIGANA: ON</button>
+                    <div class="profile-icon"><i class="fa-regular fa-user"></i></div>
+                </div>
+            </header>
+
+            <div class="content-grid">
+                <section class="news-feed">
+                    <h2 class="section-title">RECENT NEWS</h2>
+                    <div class="feed-list" id="feedList">
+                    </div>
+                </section>
+
+                <section class="article-viewer">
+                    <article class="main-article">
+                        <div class="article-meta">
+                            <span class="badge category-badge">SOCIETY</span>
+                            <span class="badge read-time"></i> 2 MINS READ</span>
+                        </div>
+                        <h1 class="article-title" id="articleTitle">連日季節外れの暑さ続く 福島市で猛暑日予想も 熱中症対策を</h1>
+
+                        <div class="japanese-raw-box">
+                            <p id="articleJapanese">
+                                「連日、季節外れの暑さが続いていますが、19日も午前中から各地で気温が上がり、福島市では日中の最高気温が35度と猛暑日が予想されています。東北から九州にかけての広い範囲で厳しい暑さとなる見込みで、こまめに水分を補給するなど、熱中症への対策を心がけてください。」
+                            </p>
+                        </div>
+
+                        <div class="ai-reading-card">
+                            <div class="ai-header">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> AI ASSISTED READING
+                            </div>
+                            <div class="ai-content" id="aiContentText">
+                                Unseasonably hot weather has been continuing for several days, and temperatures are
+                                rising across various regions from the morning of the 19th. In Fukushima City, the
+                                daytime high is expected to reach 35 degrees Celsius, marking an "extremely hot day."
+                                Severe heat is forecast for a wide area spanning from Tohoku to Kyushu. Please take
+                                precautions against heatstroke, such as staying hydrated by drinking water frequently.
+                            </div>
+                        </div>
+
+                        <div class="article-utilities">
+                            <button class="util-btn" data-tab="translate"><i class="fa-solid fa-language"></i>
+                                TRANSLATE</button>
+                            <button class="util-btn" data-tab="furigana"><i class="fa-solid fa-font"></i>
+                                FURIGANA</button>
+                        </div>
+                    </article>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
